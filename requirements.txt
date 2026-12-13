@@ -1,0 +1,5 @@
+streamlit
+numpy<2
+pillow
+pillow-heif
+tflite-runtime==2.14.0
